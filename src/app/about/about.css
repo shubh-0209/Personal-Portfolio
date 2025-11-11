@@ -1,0 +1,121 @@
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 8%;
+    gap: 4rem;
+    color: #f8fafc;
+    flex-wrap: wrap;
+  }
+  
+  .about-image img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.4);
+    border: 3px solid rgba(56, 189, 248, 0.4);
+    transition: all 0.3s ease;
+  }
+  
+  .about-image img:hover {
+    transform: scale(1.05);
+  }
+  
+  .about-text {
+    max-width: 600px;
+  }
+  
+  .about-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #38bdf8;
+  }
+  
+  .about-text p {
+    color: #cbd5e1;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+  
+  .highlight {
+    color: #22d3ee;
+  }
+  
+  .btn-primary {
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background: #0ea5e9;
+  }
+  
+  /* Skills Section */
+  .skills-section {
+    text-align: center;
+    padding: 4rem 8%;
+  }
+  
+  .skills-section h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #38bdf8;
+  }
+  
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1.5rem;
+    justify-items: center;
+  }
+  
+  .skill-card {
+    background: rgba(56, 189, 248, 0.1);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 16px;
+    padding: 1.5rem;
+    width: 140px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .skill-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .skill-card p {
+    color: #f8fafc;
+    font-weight: 500;
+  }
+  
+  .skill-card:hover {
+    background: rgba(56, 189, 248, 0.2);
+    transform: translateY(-5px);
+  }
+  
+  @media (max-width: 900px) {
+    .about-container {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .about-image img {
+      width: 250px;
+      height: 250px;
+    }
+  
+    .about-text {
+      max-width: 100%;
+    }
+  }
+  

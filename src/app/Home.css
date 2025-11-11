@@ -1,0 +1,21 @@
+@media (max-width: 900px) {
+    .hero {
+      flex-direction: column;
+      text-align: center;
+      padding: 4rem 5%;
+    }
+  
+    .hero-left {
+      margin-bottom: 2rem;
+    }
+  
+    .hero-right {
+      display: flex;
+      justify-content: center;
+    }
+  
+    .profile-img {
+      width: 250px;
+    }
+  }
+  
